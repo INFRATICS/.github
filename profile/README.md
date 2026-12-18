@@ -9,3 +9,5 @@ An electronics design studio in Noida, India.
 **Services:** [PCB design](https://infratics.in/services/pcb-design), [PCB design review](https://infratics.in/services/pcb-design-review) and [ESP32 firmware development](https://infratics.in/services/esp32-firmware-development).
 
 Website: https://infratics.in
+
+More services: PCB design in Noida at https://infratics.in/services/pcb-design-noida
